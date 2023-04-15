@@ -22,5 +22,6 @@ Our goal in this project is to convert the site that the organization has alread
 * Performance: The app should be responsive and able to handle a large number of users and transactions.
 * Reliability: The app should be reliable, with minimal downtime and a high level of availability.
 
+# Use Cases
 ![image](https://user-images.githubusercontent.com/78118809/232255883-68f3f126-0962-4b92-a141-64f057e95c12.png)
 
