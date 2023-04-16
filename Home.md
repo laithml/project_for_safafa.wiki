@@ -23,5 +23,6 @@ Our goal in this project is to convert the site that the organization has alread
 * Reliability: The app should be reliable, with minimal downtime and a high level of availability.
 
 # Use Cases
-![image](https://user-images.githubusercontent.com/78118809/232255883-68f3f126-0962-4b92-a141-64f057e95c12.png)
+![image](https://user-images.githubusercontent.com/78118809/232288936-09f2adaa-1ea2-4b95-ba96-06ed3affa1b5.png)
+
 
