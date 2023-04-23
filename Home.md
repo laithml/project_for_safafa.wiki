@@ -29,7 +29,8 @@ Our goal in this project is to convert the site that the organization has alread
 ***
 
 # Use Cases
-![image](https://user-images.githubusercontent.com/78118809/232288936-09f2adaa-1ea2-4b95-ba96-06ed3affa1b5.png)
+![image](https://user-images.githubusercontent.com/78118809/233849461-f2509c64-2f45-4942-a3ed-08570ef8fe42.png)
+
 
 ***
 
