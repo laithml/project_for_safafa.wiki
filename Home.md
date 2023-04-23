@@ -40,23 +40,23 @@ Our goal in this project is to convert the site that the organization has alread
 ### Description:
 The user wants to view a list of available courses in the app.
 
-### Actors:
+**Actors:**
 User
 
-### Pre-conditions:
+**Pre-conditions:**
 The user is logged in to their account.
 
-### Post-conditions:
+**Post-conditions:**
 The user can view the list of available courses.
 
-### Main Flow:
+**Main Flow:**
 
 1. The user selects the "Courses" option from the app's main menu.
 2. The app retrieves the list of available courses from the database.
 3. The app displays the list of courses to the user, including their name, description, and price.
 4. The user can click on a course to view more details about it.
 
-### Alternate Flows:
+**Alternate Flows:**
 
 If there are no courses available, the app displays a message to the user indicating that no courses are currently available.
 
@@ -64,43 +64,54 @@ If there are no courses available, the app displays a message to the user indica
 
 
 * ##   View Ongoing Events
-### Description:
+**Description:**
+
 The user wants to view a list of ongoing events in the app.
 
-### Actors:
+**Actors:**
+
 User
 
-## Pre-conditions:
+**Pre-conditions:**
+
 The user is logged in to their account.
 
-### Post-conditions:
+**Post-conditions:**
+
 The user can view the list of ongoing events.
 
-### Main Flow:
+**Main Flow:**
+
 1. The user selects the "Events" option from the app's main menu.
 2. The app retrieves the list of ongoing events from the database.
 3. The app displays the list of events to the user, including their name, description, and date/time.
 4. The user can click on an event to view more details about it.
 
-### Alternate Flows:
+**Alternate Flows:**
+
 If there are no ongoing events available, the app displays a message to the user indicating that no events are currently ongoing.
 
 ***
 
 * ## Edit Course Details
-### Description:
+**Description:**
+
 The admin wants to edit the details of a course, such as its name, description, price, and schedule.
 
-### Actors:
+**Actors:**
+
 Admin
 
-### Pre-conditions:
+**Pre-conditions:**
+
 The admin is logged in to their account and has access to the course editing functionality.
 
-### Post-conditions:
+**Post-conditions:**
+
 The course details have been updated in the app's database.
 
-### Main Flow:
+**Main Flow:**
+
 1. The admin selects the "Edit Courses" option from the app's main menu.
 2. The app displays a list of available courses.
 3. The admin selects the course they want to edit from the list.
@@ -109,26 +120,32 @@ The course details have been updated in the app's database.
 6. The app validates the changes and updates the course details in the database.
 7. The app displays a confirmation message to the admin.
 
-### Alternate Flows:
+**Alternate Flows:**
+
 If the admin tries to modify a field that is not allowed to be edited, the app displays an error message and does not update the course details.
 If the admin cancels the editing process, the app returns to the course list without saving any changes.
 
 ***
+
 * ## Register for User
 
-### Description:
+**Description:**
+
 The user wants to register for an account in the app.
 
-### Actors:
+**Actors:**
+
 User
 
-### Pre-conditions:
+**Pre-conditions:**
+
 None
 
-### Post-conditions: 
+**Post-conditions:**
+
 The user has successfully registered and can now log in to their account.
 
-### Main Flow:
+**Main Flow:**
 
 1. The user selects the "Register" option from the app's login page.
 2. The app prompts the user to enter their personal information, including their name, phone number, email address, and password.
@@ -137,7 +154,7 @@ The user has successfully registered and can now log in to their account.
 5. The app displays a confirmation message to the user and redirects them to the login page.
 
 
-### Alternate Flows:
+**Alternate Flows:**
 
 If the user enters invalid or incomplete information, the app displays an error message and prompts the user to correct their information.
 
