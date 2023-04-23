@@ -37,16 +37,20 @@ Our goal in this project is to convert the site that the organization has alread
 
 * ## List Courses
 
-### Description:
+**Description:**
+
 The user wants to view a list of available courses in the app.
 
 **Actors:**
+
 User
 
 **Pre-conditions:**
+
 The user is logged in to their account.
 
 **Post-conditions:**
+
 The user can view the list of available courses.
 
 **Main Flow:**
