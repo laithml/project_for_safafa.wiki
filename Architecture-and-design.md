@@ -9,7 +9,7 @@
 # Sequance Diagrams 
 ## Registration 
  
-<img width="749" alt="reg" src="https://user-images.githubusercontent.com/23000431/235350271-17ca9d6e-d32c-4352-b647-ffa8fc6dc6e7.png">
+![reg-seq](https://user-images.githubusercontent.com/23000431/235350553-fb6ff0be-e6a4-4871-8fe1-a13b707f0fad.png)
 
 
 
