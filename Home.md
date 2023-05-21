@@ -164,7 +164,7 @@ The user has successfully registered and can now log in to their account.
 If the user enters invalid or incomplete information, the app displays an error message and prompts the user to correct their information.
 
 
-# Risk Assessment:
+# Risk Assessment
 
 
  
