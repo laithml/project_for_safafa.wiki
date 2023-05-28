@@ -8,5 +8,5 @@ TST005 | Verify Course Enrollment Limit | User is logged in and has selected a c
 TST006 | Verify Event Notification | User is subscribed to event notifications | System triggers an event notification | User subscription status, event details | User should receive a push notification about the event | - | -
 | TST007   | Verify Payment service  | User is signed in   |   User attempts to pay for joining course  | Payment method information | User is enrolled in course | - | - |
 | TST008    | Verify Admin Perms | Signed in as admin | Attempt to use an admin-only feature | --  | Information in app/database changed |  -  | - |
-| TST009    | Description 3   | Condition 3   | Steps 3    | Data 3             | Expected 3      | Actual 3       | Pass      |
+| TST009    | Verify Course CRUD | Signed in as admin | Attempt to create/delete/update course    | New Course Info | A change in the (courses list)/(course) info | - | - |
 | TST010   | Description 3   | Condition 3   | Steps 3    | Data 3             | Expected 3      | Actual 3       | Pass      |
