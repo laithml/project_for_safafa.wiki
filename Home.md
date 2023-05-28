@@ -176,6 +176,10 @@ If the user enters invalid or incomplete information, the app displays an error 
 4 | User Acceptance | Low user adoption or engagement | 2 | 2 | Conduct user research, gather feedback, and iterate on the app to meet user expectations and improve user experience; invest in effective marketing and user onboarding strategies
 5 | Usability | Poor user experience or navigation | 2 | 3 | Conduct user testing and gather feedback to improve app usability, implement intuitive navigation patterns, and provide clear instructions or tutorials for new users
 6 | Legal | Non-compliance with data protection laws | 3 | 2 | Stay updated with relevant data protection regulations, implement necessary privacy measures, obtain user consent for data collection, and regularly review and update privacy policies
+7 | Infrastructure | Server or hosting provider failures | 3 | 2 | Use reliable and scalable hosting services, implement proper monitoring and backup strategies, and have a disaster recovery plan in place.
+8 | User Interface | Inconsistent or confusing user interface | 2 | 3 | Conduct user testing sessions, gather feedback, and make iterative design improvements. Follow established UI/UX design principles and guidelines.
+
+
 
 
 
