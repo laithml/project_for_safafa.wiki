@@ -178,8 +178,8 @@ If the user enters invalid or incomplete information, the app displays an error 
 6 | Legal | Non-compliance with data protection laws | 3 | 2 | Stay updated with relevant data protection regulations, implement necessary privacy measures, obtain user consent for data collection, and regularly review and update privacy policies
 7 | Infrastructure | Server or hosting provider failures | 3 | 2 | Use reliable and scalable hosting services, implement proper monitoring and backup strategies, and have a disaster recovery plan in place.
 8 | User Interface | Inconsistent or confusing user interface | 2 | 3 | Conduct user testing sessions, gather feedback, and make iterative design improvements. Follow established UI/UX design principles and guidelines.
-9 | Security | Payment processing vulnerabilities | 3| 2 | Implement secure payment gateways and adhere to industry standards (e.g., PCI DSS).
-Regularly test and audit payment processing systems for vulnerabilities
+9 | Security | Payment processing vulnerabilities | 3 | 2 | Implement secure payment gateways and adhere to industry standards (e.g., PCI DSS).
+Regularly test and audit payment processing systems for vulnerabilities.
 10 | Security |  Database vulnerabilities | 3 | 2 | Implement secure coding practices to prevent SQL injection attacks. Regularly apply security patches and updates to the database system.
 
 
