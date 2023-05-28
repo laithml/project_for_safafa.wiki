@@ -6,7 +6,7 @@
 | TST004    | Verify course registration functionality   | The user is logged in and has selected a course   | User clicks on 'Join Course' button and completes the payment process    | Selected course, payment method, payment details            | User should be registered for the course and a confirmation of registration should be shown      | User is registered for the course and receives confirmation       | Pass      |
 TST005 | Verify Course Enrollment Limit | User is logged in and has selected a course | User attempts to enroll in a course that has reached its enrollment limit | Selected course, enrollment count, maximum enrollment limit | User should receive a notification that the course is full and enrollment is not possible | - | -
 TST006 | Verify Event Notification | User is subscribed to event notifications | System triggers an event notification | User subscription status, event details | User should receive a push notification about the event | - | -
-| TST007   | Verify Payment service  | User is signed in   |     | Data 3             | Expected 3      | Actual 3       | Pass      |
+| TST007   | Verify Payment service  | User is signed in   |   User attempts to pay for joining course  | Payment method information | User is enrolled in course | Money is withdrawn from account | - |
 | TST008    | Description 3   | Condition 3   | Steps 3    | Data 3             | Expected 3      | Actual 3       | Pass      |
 | TST009    | Description 3   | Condition 3   | Steps 3    | Data 3             | Expected 3      | Actual 3       | Pass      |
 | TST010   | Description 3   | Condition 3   | Steps 3    | Data 3             | Expected 3      | Actual 3       | Pass      |
