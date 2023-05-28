@@ -9,4 +9,4 @@ TST006 | Verify Event Notification | User is subscribed to event notifications |
 | TST007   | Verify Payment service  | User is signed in   |   User attempts to pay for joining course  | Payment method information | User is enrolled in course | - | - |
 | TST008    | Verify Admin Perms | Signed in as admin | Attempt to use an admin-only feature | --  | Information in app/database changed |  -  | - |
 | TST009    | Verify Course CRUD | Signed in as admin | Attempt to create/delete/update course    | New Course Info | A change in the (courses list)/(course) info | - | - |
-| TST010   | Description 3   | Condition 3   | Steps 3    | Data 3             | Expected 3      | Actual 3       | Pass      |
+| TST010   | Verify Password Reset Functionality   | User has a registered account   | 1. User clicks on "Forgot Password" link <br> 2. User enters their registered email <br> 3. User submits the form    | Registered email: [example@email.com](mailto:example@email.com)             | User should receive a password reset email with instructions      | -      | -      |
